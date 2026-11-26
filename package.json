@@ -1,0 +1,22 @@
+{
+  "name": "nexora-portfolio",
+  "version": "1.0.0",
+  "description": "NEXORA - 3D Interactive Developer Portfolio (Amanuel)",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "threejs",
+    "3d",
+    "developer",
+    "nexora"
+  ],
+  "author": "Amanuel",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
